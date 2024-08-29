@@ -21,4 +21,4 @@ npm install
 ```bash
 npm start
 ```
-### 4. View Equinox locally hosted at [http://localhost:8000](http://localhost:3000)
+### 4. View Equinox locally hosted at [http://localhost:3001](http://localhost:3001)
